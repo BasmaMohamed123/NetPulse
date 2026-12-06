@@ -10,9 +10,10 @@ Explore the NetPulse interface and its main features.
 
 ### Dashboard
 
+![NetPulse Dashboard](docs/Dashboard.png)
+
 ![NetPulse Overview](docs/Overview.png)
 
-![NetPulse Dashboard](docs/Dashboard.png)
 
 ### Device Management
 
