@@ -4,6 +4,40 @@ NetPulse is a full-stack network monitoring application designed to monitor netw
 
 The system combines a Vue.js frontend, FastAPI backend, and PostgreSQL database, with Docker Compose for containerized deployment.
 
+## Project Screenshots
+
+Explore the NetPulse interface and its main features.
+
+### Dashboard
+
+![NetPulse Overview](docs/Overview.png)
+
+![NetPulse Dashboard](docs/Dashboard.png)
+
+### Device Management
+
+![Devices Overview](docs/Devices_overview.png)
+
+![Devices Management](docs/Devices.png)
+
+### Incident Management
+
+![Incidents Overview](docs/Incidents_overview.png)
+
+![Incidents](docs/Incedints.png)
+
+![Incidents Details](docs/Incedints2.png)
+
+### Analytics & Monitoring
+
+![Analytics Dashboard](docs/Analytics.png)
+
+![Analytics Details](docs/Analytics2.png)
+
+![Analytics Charts](docs/Analytics3.png)
+
+---
+
 ## Features
 
 - **Dashboard:** View network status, device statistics, availability, and monitoring metrics.
@@ -79,12 +113,20 @@ NetPulse/
 │   │   ├── stores/
 │   │   ├── types/
 │   │   └── views/
-│   │       ├── DashboardView.vue
-│   │       ├── DevicesView.vue
-│   │       ├── IncidentsView.vue
-│   │       └── AnalyticsView.vue
 │   ├── Dockerfile
 │   └── package.json
+│
+├── docs/
+│   ├── Overview.png
+│   ├── Dashboard.png
+│   ├── Devices.png
+│   ├── Devices_overview.png
+│   ├── Incedints.png
+│   ├── Incedints2.png
+│   ├── Incidents_overview.png
+│   ├── Analytics.png
+│   ├── Analytics2.png
+│   └── Analytics3.png
 │
 ├── docker-compose.yml
 └── README.md
@@ -154,13 +196,11 @@ docker compose logs -f
 docker compose down
 ```
 
-To stop the application without deleting the persistent database volume, use the command above.
+This stops the application containers without deleting the persistent database volume.
 
 ## Backend API
 
 The backend exposes REST API endpoints under `/api/v1`.
-
-Main API modules:
 
 | Module | Responsibility |
 |---|---|
@@ -169,7 +209,7 @@ Main API modules:
 | Incidents | Incident tracking and management |
 | Monitoring | Monitoring results and related operations |
 
-Interactive API documentation is available at:
+Interactive API documentation:
 
 `http://localhost:8080/docs`
 
